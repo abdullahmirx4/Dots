@@ -1,0 +1,2 @@
+# Dots
+Qt free
